@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-08 17:17",
+ "generado_utc": "2026-12-08 17:26",
  "sondeo": [
   "cnbc HTTP 200 38532 bytes",
   "cnbc simbolos devueltos 46",
@@ -11,11 +11,11 @@
    "simbolo": ".SPX",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 7230.31,
-   "var_pct": 0.11,
-   "hora_cruda": "2026-12-08T12:17:24.000-0500",
+   "ultimo": 7232.27,
+   "var_pct": 0.13,
+   "hora_cruda": "2026-12-08T12:26:42.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
+   "hora_andorra": "2026-12-08 18:26",
    "antiguedad_min": 0
   },
   {
@@ -23,23 +23,23 @@
    "simbolo": ".RUT",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 2708.18,
-   "var_pct": -0.63,
-   "hora_cruda": "2026-12-08T12:02:00.000-0500",
+   "ultimo": 2706.975,
+   "var_pct": -0.67,
+   "hora_cruda": "2026-12-08T12:11:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:02",
-   "antiguedad_min": 15
+   "hora_andorra": "2026-12-08 18:11",
+   "antiguedad_min": 16
   },
   {
    "instrumento": "EE.UU. 30 (Dow Jones)",
    "simbolo": ".DJI",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 50513.18,
+   "ultimo": 50510.51,
    "var_pct": 0.18,
-   "hora_cruda": "2026-12-08T12:17:24.000-0500",
+   "hora_cruda": "2026-12-08T12:26:42.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
+   "hora_andorra": "2026-12-08 18:26",
    "antiguedad_min": 0
   },
   {
@@ -52,7 +52,7 @@
    "hora_cruda": "2026-12-08T18:00:00.000+0100",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 18:00",
-   "antiguedad_min": 17
+   "antiguedad_min": 27
   },
   {
    "instrumento": "Japon 225 (Nikkei)",
@@ -64,7 +64,7 @@
    "hora_cruda": "2026-12-08T15:45:03.000+0900",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 07:45",
-   "antiguedad_min": 632
+   "antiguedad_min": 642
   },
   {
    "instrumento": "ASX 200",
@@ -76,7 +76,7 @@
    "hora_cruda": "2026-12-08T16:07:44.000+1000",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 07:07",
-   "antiguedad_min": 670
+   "antiguedad_min": 679
   },
   {
    "instrumento": "Suiza 20 (SMI)",
@@ -88,7 +88,7 @@
    "hora_cruda": "2026-12-08T17:31:17.000+0100",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 17:31",
-   "antiguedad_min": 46
+   "antiguedad_min": 55
   },
   {
    "instrumento": "Noruega 25 (OBX)",
@@ -97,10 +97,10 @@
    "fuente": "cnbc",
    "ultimo": 2051.15,
    "var_pct": -0.2,
-   "hora_cruda": "2026-12-08T18:00:01.000+0100",
+   "hora_cruda": "2026-12-08T18:05:02.000+0100",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:00",
-   "antiguedad_min": 17
+   "hora_andorra": "2026-12-08 18:05",
+   "antiguedad_min": 22
   },
   {
    "instrumento": "Italia 40 (FTSE MIB)",
@@ -112,7 +112,7 @@
    "hora_cruda": "2026-12-08T16:35:00.000+0000",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 17:35",
-   "antiguedad_min": 42
+   "antiguedad_min": 52
   },
   {
    "instrumento": "Polonia 20 (WIG20)",
@@ -127,10 +127,10 @@
    "fuente": "cnbc",
    "ultimo": 8310.46,
    "var_pct": -0.43,
-   "hora_cruda": "2026-12-08T18:00:01.000+0100",
+   "hora_cruda": "2026-12-08T18:05:02.000+0100",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:00",
-   "antiguedad_min": 17
+   "hora_andorra": "2026-12-08 18:05",
+   "antiguedad_min": 22
   },
   {
    "instrumento": "Europa 50 (Euro Stoxx 50)",
@@ -142,7 +142,7 @@
    "hora_cruda": "2026-12-08T17:00:00.000+0000",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 18:00",
-   "antiguedad_min": 17
+   "antiguedad_min": 27
   },
   {
    "instrumento": "UK 100 (FTSE 100)",
@@ -154,7 +154,7 @@
    "hora_cruda": "2026-12-08T16:35:00.000+0000",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 17:35",
-   "antiguedad_min": 42
+   "antiguedad_min": 52
   },
   {
    "instrumento": "Austria 20 (ATX)",
@@ -167,11 +167,11 @@
    "simbolo": ".NDX",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 26546.819,
-   "var_pct": 0.35,
-   "hora_cruda": "2026-12-08T12:17:24.000-0500",
+   "ultimo": 26575.076,
+   "var_pct": 0.46,
+   "hora_cruda": "2026-12-08T12:26:42.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
+   "hora_andorra": "2026-12-08 18:26",
    "antiguedad_min": 0
   },
   {
@@ -184,7 +184,7 @@
    "hora_cruda": "2026-12-08T17:35:30.000+0100",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 17:35",
-   "antiguedad_min": 42
+   "antiguedad_min": 51
   },
   {
    "instrumento": "Holanda 25 (AEX)",
@@ -193,21 +193,21 @@
    "fuente": "cnbc",
    "ultimo": 1122.37,
    "var_pct": -0.05,
-   "hora_cruda": "2026-12-08T18:00:01.000+0100",
+   "hora_cruda": "2026-12-08T18:05:02.000+0100",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:00",
-   "antiguedad_min": 17
+   "hora_andorra": "2026-12-08 18:05",
+   "antiguedad_min": 22
   },
   {
    "instrumento": "US MidCap 400",
    "simbolo": ".MID",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 3604.42,
-   "var_pct": -0.44,
-   "hora_cruda": "2026-12-08T12:17:21.000-0500",
+   "ultimo": 3603.96,
+   "var_pct": -0.45,
+   "hora_cruda": "2026-12-08T12:26:41.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
+   "hora_andorra": "2026-12-08 18:26",
    "antiguedad_min": 0
   },
   {
@@ -220,18 +220,18 @@
    "hora_cruda": "2026-12-08T17:00:00.000+0000",
    "mercado": "REG_MKT",
    "hora_andorra": "2026-12-08 18:00",
-   "antiguedad_min": 17
+   "antiguedad_min": 27
   },
   {
    "instrumento": "VIX",
    "simbolo": ".VIX",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 22.47,
-   "var_pct": -3.4,
-   "hora_cruda": "2026-12-08T12:17:16.000-0500",
+   "ultimo": 22.39,
+   "var_pct": -3.74,
+   "hora_cruda": "2026-12-08T12:26:31.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
+   "hora_andorra": "2026-12-08 18:26",
    "antiguedad_min": 0
   },
   {
@@ -239,11 +239,11 @@
    "simbolo": "@CL.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 81.56,
-   "var_pct": -0.04,
-   "hora_cruda": "2026-12-08T12:07:23.000-0500",
+   "ultimo": 81.54,
+   "var_pct": -0.06,
+   "hora_cruda": "2026-12-08T12:16:40.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -251,11 +251,11 @@
    "simbolo": "@LCO.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 89.86,
-   "var_pct": -0.03,
-   "hora_cruda": "2026-12-08T18:07:23.000+0100",
+   "ultimo": 89.82,
+   "var_pct": -0.08,
+   "hora_cruda": "2026-12-08T18:16:40.000+0100",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -263,11 +263,11 @@
    "simbolo": "@NG.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 3.646,
-   "var_pct": 4.86,
-   "hora_cruda": "2026-12-08T12:07:17.000-0500",
+   "ultimo": 3.641,
+   "var_pct": 4.72,
+   "hora_cruda": "2026-12-08T12:16:37.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -275,11 +275,11 @@
    "simbolo": "@GC.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 3795.4,
-   "var_pct": 0.28,
-   "hora_cruda": "2026-12-08T12:07:20.000-0500",
+   "ultimo": 3799.6,
+   "var_pct": 0.39,
+   "hora_cruda": "2026-12-08T12:16:39.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -287,11 +287,11 @@
    "simbolo": "@SI.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 45.19,
-   "var_pct": 0.28,
-   "hora_cruda": "2026-12-08T12:07:18.000-0500",
+   "ultimo": 45.235,
+   "var_pct": 0.38,
+   "hora_cruda": "2026-12-08T12:16:39.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -299,11 +299,11 @@
    "simbolo": ".DXY",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 104.69,
+   "ultimo": 104.683,
    "var_pct": 0.04,
-   "hora_cruda": "2026-12-08T12:17:23.000-0500",
+   "hora_cruda": "2026-12-08T12:26:42.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
+   "hora_andorra": "2026-12-08 18:26",
    "antiguedad_min": 0
   },
   {
@@ -313,70 +313,70 @@
    "fuente": "cnbc",
    "ultimo": 1.087,
    "var_pct": -0.0092,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "GBP/USD",
    "simbolo": "GBP=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 1.3009,
-   "var_pct": 0.11,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "ultimo": 1.3011,
+   "var_pct": 0.12,
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "USD/JPY",
    "simbolo": "JPY=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 160.66,
+   "ultimo": 160.65,
    "var_pct": 0.19,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "USD/CAD",
    "simbolo": "CAD=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 1.4249,
-   "var_pct": 0.02,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "ultimo": 1.4247,
+   "var_pct": 0.01,
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "AUD/USD",
    "simbolo": "AUD=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 0.6573,
-   "var_pct": -0.1064,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "ultimo": 0.6574,
+   "var_pct": -0.0912,
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "NZD/USD",
    "simbolo": "NZD=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 0.5411,
-   "var_pct": 0.2223,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "ultimo": 0.5412,
+   "var_pct": 0.2408,
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "USD/CHF",
@@ -385,46 +385,46 @@
    "fuente": "cnbc",
    "ultimo": 0.8548,
    "var_pct": 0.2698,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "EUR/GBP",
    "simbolo": "EURGBP=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 0.8354,
-   "var_pct": -0.0957,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "ultimo": 0.8353,
+   "var_pct": -0.1076,
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "EUR/JPY",
    "simbolo": "EURJPY=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 174.64,
+   "ultimo": 174.63,
    "var_pct": 0.18,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "CAD/JPY",
    "simbolo": "CADJPY=",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 112.73,
-   "var_pct": 0.2,
-   "hora_cruda": "2026-12-08T12:17:00.000-0500",
+   "ultimo": 112.74,
+   "var_pct": 0.21,
+   "hora_cruda": "2026-12-08T12:26:00.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
-   "antiguedad_min": 0
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 1
   },
   {
    "instrumento": "Treasury 2Y (rendimiento)",
@@ -433,9 +433,9 @@
    "fuente": "cnbc",
    "ultimo": 4.796,
    "var_pct": null,
-   "hora_cruda": "2026-12-08T12:17:12.000-0500",
+   "hora_cruda": "2026-12-08T12:26:31.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:17",
+   "hora_andorra": "2026-12-08 18:26",
    "antiguedad_min": 0
   },
   {
@@ -445,21 +445,21 @@
    "fuente": "cnbc",
    "ultimo": 4.977,
    "var_pct": -0.5396,
-   "hora_cruda": "2026-12-08T12:16:46.000-0500",
+   "hora_cruda": "2026-12-08T12:26:31.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:16",
-   "antiguedad_min": 1
+   "hora_andorra": "2026-12-08 18:26",
+   "antiguedad_min": 0
   },
   {
    "instrumento": "FUT Russell 2000",
    "simbolo": "@TFS.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 2709.2,
-   "var_pct": -0.73,
-   "hora_cruda": "2026-12-08T12:07:22.000-0500",
+   "ultimo": 2708.7,
+   "var_pct": -0.75,
+   "hora_cruda": "2026-12-08T12:16:40.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -467,11 +467,11 @@
    "simbolo": "@VX.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 21.4,
-   "var_pct": -2.72,
-   "hora_cruda": "2026-12-08T12:07:22.369-0500",
+   "ultimo": 21.45,
+   "var_pct": -2.49,
+   "hora_cruda": "2026-12-08T12:16:35.015-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -479,11 +479,11 @@
    "simbolo": "@DX.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 104.695,
-   "var_pct": 0.06,
-   "hora_cruda": "2026-12-08T12:07:22.000-0500",
+   "ultimo": 104.67,
+   "var_pct": 0.04,
+   "hora_cruda": "2026-12-08T12:16:41.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -491,23 +491,23 @@
    "simbolo": "@NK.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 59300.0,
-   "var_pct": 0.4,
-   "hora_cruda": "2026-12-08T12:07:13.000-0500",
+   "ultimo": 59290.0,
+   "var_pct": 0.38,
+   "hora_cruda": "2026-12-08T12:14:55.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
-   "antiguedad_min": 10
+   "hora_andorra": "2026-12-08 18:14",
+   "antiguedad_min": 12
   },
   {
    "instrumento": "FUT FTSE 100",
    "simbolo": "@FFI.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 10973.0,
-   "var_pct": -0.21,
-   "hora_cruda": "2026-12-08T18:07:19.000+0100",
+   "ultimo": 10975.0,
+   "var_pct": -0.2,
+   "hora_cruda": "2026-12-08T18:16:39.000+0100",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -515,11 +515,11 @@
    "simbolo": "@SP.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 7241.0,
-   "var_pct": 0.13,
-   "hora_cruda": "2026-12-08T12:07:21.000-0500",
+   "ultimo": 7238.0,
+   "var_pct": 0.09,
+   "hora_cruda": "2026-12-08T12:16:39.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -527,11 +527,11 @@
    "simbolo": "@ND.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 26595.75,
-   "var_pct": 0.4,
-   "hora_cruda": "2026-12-08T12:07:20.000-0500",
+   "ultimo": 26582.75,
+   "var_pct": 0.35,
+   "hora_cruda": "2026-12-08T12:16:41.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   },
   {
@@ -539,11 +539,11 @@
    "simbolo": "@DJ.1",
    "estado": "ok",
    "fuente": "cnbc",
-   "ultimo": 50578.0,
-   "var_pct": 0.19,
-   "hora_cruda": "2026-12-08T12:07:23.000-0500",
+   "ultimo": 50557.0,
+   "var_pct": 0.15,
+   "hora_cruda": "2026-12-08T12:16:38.000-0500",
    "mercado": "REG_MKT",
-   "hora_andorra": "2026-12-08 18:07",
+   "hora_andorra": "2026-12-08 18:16",
    "antiguedad_min": 10
   }
  ],
@@ -984,6 +984,11 @@
      "18:07",
      81.56,
      -0.04
+    ],
+    [
+     "18:16",
+     81.54,
+     -0.06
     ]
    ],
    "Brent": [
@@ -1361,6 +1366,11 @@
      "18:07",
      89.86,
      -0.03
+    ],
+    [
+     "18:16",
+     89.82,
+     -0.08
     ]
    ],
    "Gas natural EEUU": [
@@ -1738,6 +1748,11 @@
      "18:07",
      3.646,
      4.86
+    ],
+    [
+     "18:16",
+     3.641,
+     4.72
     ]
    ],
    "Oro": [
@@ -2115,6 +2130,11 @@
      "18:07",
      3795.4,
      0.28
+    ],
+    [
+     "18:16",
+     3799.6,
+     0.39
     ]
    ],
    "Plata": [
@@ -2492,6 +2512,11 @@
      "18:07",
      45.19,
      0.28
+    ],
+    [
+     "18:16",
+     45.235,
+     0.38
     ]
    ],
    "DXY": [
@@ -2869,6 +2894,11 @@
      "18:17",
      104.69,
      0.04
+    ],
+    [
+     "18:26",
+     104.683,
+     0.04
     ]
    ],
    "EUR/USD": [
@@ -3244,6 +3274,11 @@
     ],
     [
      "18:17",
+     1.087,
+     -0.0092
+    ],
+    [
+     "18:26",
      1.087,
      -0.0092
     ]
@@ -3623,6 +3658,11 @@
      "18:17",
      1.3009,
      0.11
+    ],
+    [
+     "18:26",
+     1.3011,
+     0.12
     ]
    ],
    "USD/JPY": [
@@ -3999,6 +4039,11 @@
     [
      "18:17",
      160.66,
+     0.19
+    ],
+    [
+     "18:26",
+     160.65,
      0.19
     ]
    ],
@@ -4377,6 +4422,11 @@
      "18:17",
      1.4249,
      0.02
+    ],
+    [
+     "18:26",
+     1.4247,
+     0.01
     ]
    ],
    "AUD/USD": [
@@ -4754,6 +4804,11 @@
      "18:17",
      0.6573,
      -0.1064
+    ],
+    [
+     "18:26",
+     0.6574,
+     -0.0912
     ]
    ],
    "NZD/USD": [
@@ -5131,6 +5186,11 @@
      "18:17",
      0.5411,
      0.2223
+    ],
+    [
+     "18:26",
+     0.5412,
+     0.2408
     ]
    ],
    "USD/CHF": [
@@ -5506,6 +5566,11 @@
     ],
     [
      "18:17",
+     0.8548,
+     0.2698
+    ],
+    [
+     "18:26",
      0.8548,
      0.2698
     ]
@@ -5885,6 +5950,11 @@
      "18:17",
      0.8354,
      -0.0957
+    ],
+    [
+     "18:26",
+     0.8353,
+     -0.1076
     ]
    ],
    "EUR/JPY": [
@@ -6261,6 +6331,11 @@
     [
      "18:17",
      174.64,
+     0.18
+    ],
+    [
+     "18:26",
+     174.63,
      0.18
     ]
    ],
@@ -6639,6 +6714,11 @@
      "18:17",
      112.73,
      0.2
+    ],
+    [
+     "18:26",
+     112.74,
+     0.21
     ]
    ],
    "Treasury 2Y (rendimiento)": [
@@ -7014,6 +7094,11 @@
     ],
     [
      "18:17",
+     4.796,
+     null
+    ],
+    [
+     "18:26",
      4.796,
      null
     ]
@@ -7393,6 +7478,11 @@
      "18:16",
      4.977,
      -0.5396
+    ],
+    [
+     "18:26",
+     4.977,
+     -0.5396
     ]
    ],
    "FUT Russell 2000": [
@@ -7770,6 +7860,11 @@
      "18:07",
      2709.2,
      -0.73
+    ],
+    [
+     "18:16",
+     2708.7,
+     -0.75
     ]
    ],
    "FUT VIX": [
@@ -8142,6 +8237,11 @@
      "18:07",
      21.4,
      -2.72
+    ],
+    [
+     "18:16",
+     21.45,
+     -2.49
     ]
    ],
    "FUT DXY": [
@@ -8519,6 +8619,11 @@
      "18:07",
      104.695,
      0.06
+    ],
+    [
+     "18:16",
+     104.67,
+     0.04
     ]
    ],
    "FUT Nikkei": [
@@ -8881,6 +8986,11 @@
      "18:07",
      59300.0,
      0.4
+    ],
+    [
+     "18:14",
+     59290.0,
+     0.38
     ]
    ],
    "FUT FTSE 100": [
@@ -9258,6 +9368,11 @@
      "18:07",
      10973.0,
      -0.21
+    ],
+    [
+     "18:16",
+     10975.0,
+     -0.2
     ]
    ],
    "FUT S&P 500": [
@@ -9635,6 +9750,11 @@
      "18:07",
      7241.0,
      0.13
+    ],
+    [
+     "18:16",
+     7238.0,
+     0.09
     ]
    ],
    "FUT Nasdaq 100": [
@@ -10012,6 +10132,11 @@
      "18:07",
      26595.75,
      0.4
+    ],
+    [
+     "18:16",
+     26582.75,
+     0.35
     ]
    ],
    "FUT Dow (verificar)": [
@@ -10389,6 +10514,11 @@
      "18:07",
      50578.0,
      0.19
+    ],
+    [
+     "18:16",
+     50557.0,
+     0.15
     ]
    ],
    "Noruega 25 (OBX)": [
@@ -10684,6 +10814,11 @@
     ],
     [
      "18:00",
+     2051.15,
+     -0.2
+    ],
+    [
+     "18:05",
      2051.15,
      -0.2
     ]
@@ -11268,6 +11403,11 @@
     ],
     [
      "18:00",
+     8310.46,
+     -0.43
+    ],
+    [
+     "18:05",
      8310.46,
      -0.43
     ]
@@ -12428,6 +12568,11 @@
      "18:00",
      1122.37,
      -0.05
+    ],
+    [
+     "18:05",
+     1122.37,
+     -0.05
     ]
    ],
    "Europe 600 (STOXX 600)": [
@@ -13012,6 +13157,11 @@
      "18:17",
      22.47,
      -3.4
+    ],
+    [
+     "18:26",
+     22.39,
+     -3.74
     ]
    ],
    "Alemania 40 (DAX)": [
@@ -13663,6 +13813,11 @@
      "18:17",
      7230.31,
      0.11
+    ],
+    [
+     "18:26",
+     7232.27,
+     0.13
     ]
    ],
    "EE.UU. 30 (Dow Jones)": [
@@ -13754,6 +13909,11 @@
     [
      "18:17",
      50513.18,
+     0.18
+    ],
+    [
+     "18:26",
+     50510.51,
      0.18
     ]
    ],
@@ -13847,6 +14007,11 @@
      "18:17",
      26546.819,
      0.35
+    ],
+    [
+     "18:26",
+     26575.076,
+     0.46
     ]
    ],
    "US MidCap 400": [
@@ -13939,6 +14104,11 @@
      "18:17",
      3604.42,
      -0.44
+    ],
+    [
+     "18:26",
+     3603.96,
+     -0.45
     ]
    ],
    "EE.UU. 2000 (Russell 2000)": [
@@ -14026,6 +14196,11 @@
      "18:02",
      2708.18,
      -0.63
+    ],
+    [
+     "18:11",
+     2706.975,
+     -0.67
     ]
    ]
   }
