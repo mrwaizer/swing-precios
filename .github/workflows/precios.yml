@@ -1,7 +1,11 @@
 name: precios
+# Bucle continuo 24/7 con relevo cada ~5h40m.
+# Solo descarga precios/noticias de lunes a viernes, 05:00-21:15 (hora Andorra).
+# Fuera de ese horario el bucle espera dormido, asi la cadena nunca se corta.
+# El cron horario es solo un respaldo por si la cadena se rompe.
 on:
   schedule:
-    - cron: "7,37 4-19 * * 1-5"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       handoff:
@@ -10,6 +14,10 @@ on:
 permissions:
   contents: write
   actions: write
+# Nunca dos bucles a la vez: una ejecucion activa y como mucho una en espera.
+concurrency:
+  group: precios-bucle
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -22,32 +30,27 @@ jobs:
       - name: Bucle de precios
         env:
           GH_TOKEN: ${{ github.token }}
-          HANDOFF: ${{ github.event.inputs.handoff }}
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
           START=$(date +%s)
-          LAST=$(git log -1 --format=%ct -- precios.txt)
-          AGE=$(( START - LAST ))
-          if [ "$HANDOFF" != "true" ] && [ "$AGE" -lt 720 ]; then
-            echo "Otro bucle ya esta actualizando (hace ${AGE}s). Salgo."
-            exit 0
-          fi
           while true; do
-            H=$(TZ=Europe/Andorra date +%H%M)
             NOW=$(date +%s)
-            if [ "$H" -gt 2115 ] || [ $(( NOW - START )) -gt 20400 ]; then break; fi
-            python fetch_prices.py || true
-            python fetch_news.py || true
-            git add precios.json precios.txt historial.csv
-            git add noticias.txt 2>/dev/null || true
-            git commit -m "precios $(date -u +%F_%H:%M)" || echo "sin cambios"
-            git pull --rebase --autostash || true
-            git push || (git pull --rebase --autostash && git push) || true
+            if [ $(( NOW - START )) -gt 20400 ]; then break; fi
+            H=$(TZ=Europe/Andorra date +%H%M)
+            D=$(TZ=Europe/Andorra date +%u)
+            if [ "$D" -le 5 ] && [ "$H" -ge 500 ] && [ "$H" -le 2115 ]; then
+              python fetch_prices.py || true
+              python fetch_news.py || true
+              git add precios.json precios.txt historial.csv
+              git add noticias.txt 2>/dev/null || true
+              git commit -m "precios $(date -u +%F_%H:%M)" || echo "sin cambios"
+              git pull --rebase --autostash || true
+              git push || (git pull --rebase --autostash && git push) || true
+            else
+              echo "Fuera de horario (dia $D, $H): espero"
+            fi
             sleep 540
           done
-          H=$(TZ=Europe/Andorra date +%H%M)
-          if [ "$H" -le 2115 ]; then
-            echo "Relevo: lanzo el siguiente bucle"
-            gh workflow run precios.yml -f handoff=true
-          fi
+          echo "Relevo: lanzo el siguiente bucle"
+          gh workflow run precios.yml -f handoff=true
